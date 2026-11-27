@@ -80,7 +80,7 @@ const Footer = () => {
 
         {/* Bottom Section: Copyright with Owner Name */}
         <div className="mt-8 text-center text-sm text-gray-500 border-t border-slate-800 pt-4">
-          &copy; {new Date().getFullYear()} BiteCount by Sikandar Patel. All rights reserved.
+          &copy; {new Date().getFullYear()} BiteCount by Nazish Ali. All rights reserved.
         </div>
       </div>
 
