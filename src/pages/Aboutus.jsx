@@ -165,7 +165,7 @@ const AboutUs = () => {
             </div>
             <div className="text-center mt-8 pt-6 border-t border-slate-600">
               <p className="text-gray-400 text-sm">
-                Founded by <span className="text-red-400 font-semibold">Sikandar Patel</span>, a passionate B.Tech student and fitness & coding enthusiast.
+                Founded by <span className="text-red-400 font-semibold">Nazish Ali</span>, a passionate B.Tech student and fitness & coding enthusiast.
               </p>
             </div>
           </div>
