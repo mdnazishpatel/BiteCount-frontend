@@ -28,7 +28,7 @@ const Footer = () => {
               <Github className="h-6 w-6 text-gray-300 group-hover:text-red-400 transition-colors duration-300" />
             </a>
             <a
-              href="https://www.linkedin.com/in/nazish-patel-8a71272a0"
+              href="https://www.linkedin.com/in/nazish-ali-8a71272a0"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex items-center justify-center w-12 h-12 bg-slate-800 rounded-xl border border-slate-700 hover:border-red-500/50 hover:bg-slate-700 transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105"
